@@ -2,3 +2,4 @@ This wiki contains all documentation regarding VSTS extensions created within Mi
 
 ## Extensions
 * [File Content to Variable](https://github.com/MaikvanderGaag/msft-vsts-extensions/wiki/File-Content-to-Variable)
+* [Publish Stream Analytics Transformation](https://github.com/MaikvanderGaag/msft-vsts-extensions/wiki/Publish-Stream-Analytics-Transformation)
